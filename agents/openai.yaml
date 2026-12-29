@@ -1,0 +1,4 @@
+interface:
+  display_name: "README Up"
+  short_description: "整理中英文 README、生成明暗封面，核对项目链接与使用步骤"
+  default_prompt: "使用 $readme-up 为这个仓库设计中英文 README 和与项目风格一致的双主题封面，并检查链接与示例。"
